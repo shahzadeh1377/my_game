@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: "Vazirmatn", "DM Sans", system-ui, sans-serif;
+  }
+
+  [dir="ltr"] {
+    font-family: "DM Sans", "Vazirmatn", system-ui, sans-serif;
+  }
+}
+
+.font-display {
+  font-family: "Cinzel", "Vazirmatn", serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

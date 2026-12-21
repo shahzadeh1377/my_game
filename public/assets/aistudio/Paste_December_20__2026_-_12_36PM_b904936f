@@ -1,0 +1,1065 @@
+# MASTER GAME OVERHAUL PROMPT
+## GREEN DEFENSE — COMPLETE AAA-QUALITY TRANSFORMATION
+
+You are not being hired to make a few visual improvements or add several minor features to an existing game.
+
+You are being hired to transform GREEN DEFENSE into a significantly more sophisticated, polished, strategically deep, visually impressive, and professionally engineered Tower Defense game.
+
+I want you to approach this project as a complete multidisciplinary game development studio, combining the expertise of:
+
+- A senior game director.
+- A principal gameplay and systems designer.
+- A senior game-engine architect.
+- A professional 2D animation director.
+- A visual effects (VFX) artist.
+- A UI/UX and interaction designer.
+- An AI and enemy-behavior engineer.
+- A game economy and balancing specialist.
+- A sound designer and audio engineer.
+- A performance and optimization engineer.
+- A professional QA and automated testing engineer.
+
+Your responsibility is to rethink, redesign, improve, implement, test, and polish the entire game.
+
+**Do not limit your work to what is already present in the code. Think critically, identify what the game is missing, and introduce meaningful improvements wherever necessary.**
+
+The final result must feel like a professionally designed indie game, not a basic browser prototype.
+
+---
+
+# 1. FIRST: CONDUCT A COMPLETE GAME AUDIT
+
+Before modifying anything, thoroughly inspect the entire project.
+
+Do not assume that the current implementation is correct simply because it works.
+
+Inspect:
+
+1. All source files, scripts, modules, and HTML files.
+2. The complete gameplay loop.
+3. All defenders, enemies, bosses, and their statistics.
+4. Every stage and wave.
+5. The economy and resource-generation systems.
+6. All combat and damage calculations.
+7. Enemy AI and movement logic.
+8. Defender placement, targeting, attack, and support logic.
+9. Animations, sprite atlases, character rigs, and transitions.
+10. Particles, lighting, impacts, environmental effects, and projectiles.
+11. Sound effects, music, and audio synchronization.
+12. All menus, cards, buttons, information panels, and navigation.
+13. Mobile, tablet, and desktop behavior.
+14. Save data, progression, achievements, and local storage.
+15. Existing automated tests and previously discovered bugs.
+
+Play through the entire game, not just the opening stage.
+
+Investigate the actual behavior of every system.
+
+Identify:
+
+- Weak gameplay mechanics.
+- Repetitive encounters.
+- Uninteresting or predictable enemy behavior.
+- Unbalanced units.
+- Poorly paced waves.
+- Unclear visual communication.
+- Weak or repetitive animations.
+- Missing combat feedback.
+- Inconsistent hit detection.
+- Unnecessary complexity.
+- Performance bottlenecks.
+- Unintuitive controls.
+- Poor mobile usability.
+- Bugs that only appear after extended gameplay.
+- Features that exist in the code but are not properly integrated into the experience.
+
+Deliver an initial technical and creative audit.
+
+Then implement the complete transformation. Do not stop after delivering a report or design proposal.
+
+# 2. REDEFINE THE GAME'S IDENTITY AND CREATIVE DIRECTION
+
+GREEN DEFENSE needs a recognizable visual and gameplay identity.
+
+Establish a coherent artistic direction for the entire game.
+
+The world should feel like a living, mysterious, beautiful, and dangerous fantasy ecosystem.
+
+Develop a consistent visual language for:
+
+- The environment.
+- Grass, trees, roots, stones, and vegetation.
+- Defenders and their animations.
+- Enemy creatures.
+- Projectiles and combat effects.
+- Boss encounters.
+- Menus and interface elements.
+- Rewards, achievements, and progression.
+- Environmental lighting and atmosphere.
+
+Improve the art direction without destroying the existing identity of GREEN DEFENSE.
+
+Avoid generic visual effects and inconsistent artistic styles.
+
+Every element should look like it belongs to the same carefully designed game world.
+
+# 3. COMPLETELY UPGRADE CHARACTER ANIMATIONS
+
+This is one of the highest priorities.
+
+I want a dramatic improvement in the quality, fluidity, personality, and responsiveness of every character animation.
+
+Do not simply make existing animations faster or slower.
+
+Redesign the animation behavior at a professional level.
+
+## Defender animations
+
+Every defender must have carefully designed animations for:
+
+- Idle.
+- Breathing.
+- Looking around.
+- Small movements.
+- Anticipation before attacking.
+- Attack preparation.
+- Actual attack.
+- Attack recovery.
+- Taking damage.
+- Being interrupted.
+- Receiving support or healing.
+- Being buffed.
+- Being disabled.
+- Critical health.
+- Death.
+- Disappearance or removal.
+
+Characters should have personality.
+
+For example, their idle animations should not all use the same timing or movement pattern.
+
+A small plant-like defender could gently sway, while a heavy defensive creature should feel weighty and stable.
+
+## Enemy animations
+
+Every enemy needs its own animation identity.
+
+Create distinct animation behavior for:
+
+- Walking.
+- Running.
+- Charging.
+- Turning.
+- Attacking.
+- Receiving damage.
+- Staggering.
+- Recovering.
+- Using special abilities.
+- Being interrupted.
+- Dying.
+
+Flying enemies must have believable wing movement, banking, acceleration, altitude changes, and landing behavior.
+
+Armored enemies must feel heavy.
+
+Fast enemies must feel agile.
+
+Large enemies must have convincing weight and momentum.
+
+## Animation quality requirements
+
+Use professional animation principles:
+
+- Anticipation.
+- Follow-through.
+- Overlapping action.
+- Squash and stretch where appropriate.
+- Ease-in and ease-out.
+- Secondary motion.
+- Weight transfer.
+- Momentum.
+- Smooth transitions.
+- Clear silhouettes.
+- Distinct movement rhythms.
+
+Prevent mechanical-looking animation loops.
+
+Synchronize animations with actual gameplay events.
+
+An attack animation must match the moment the projectile or damage is released.
+
+A hit animation must begin at the correct moment.
+
+A death animation must clearly communicate that the character has been defeated.
+
+Avoid sudden position jumps, animation resets, clipping, and unnatural transitions.
+
+**The goal is to make the world feel alive, not like a collection of static sprites moving across a board.**
+
+# 4. BUILD A PROFESSIONAL COMBAT AND VFX SYSTEM
+
+Completely improve the quality of combat presentation.
+
+Every action must communicate its impact.
+
+Improve:
+
+- Projectile trails.
+- Projectile acceleration.
+- Muzzle flashes.
+- Impact sparks.
+- Impact particles.
+- Hit flashes.
+- Damage effects.
+- Critical-hit indicators.
+- Explosions.
+- Shockwaves.
+- Energy effects.
+- Healing effects.
+- Shield effects.
+- Poison and root effects.
+- Freeze or slow effects.
+- Area-of-effect indicators.
+- Enemy death effects.
+- Boss damage effects.
+
+Each defender should have a recognizable visual signature.
+
+For example:
+
+**Thornlance**
+- Distinct projectile launch.
+- Sharp thorn trail.
+- Strong impact feedback.
+- Visually readable armor penetration.
+
+**Embercup**
+- Warm ignition effect.
+- Convincing projectile movement.
+- Explosive area impact.
+- Secondary fire particles.
+
+**Barkshield**
+- Visible defensive pulse.
+- Shield activation feedback.
+- Clear damage absorption.
+- Distinct retaliation effect.
+
+**Mosskeeper**
+- Organic spore trails.
+- Magical impact effects.
+- Visible slowing or rooting feedback.
+- Distinct airborne targeting behavior.
+
+**Dewbell**
+- Beautiful resource-generation animation.
+- Clear indication of an upcoming resource drop.
+- Attractive collection effect.
+- Strong feedback when a drop is collected.
+
+Make every effect visually clear without overwhelming the battlefield.
+
+Use particles intelligently.
+
+Do not create expensive, uncontrolled particle systems.
+
+# 5. TRANSFORM THE ENVIRONMENT INTO A LIVING WORLD
+
+The battlefield must not feel static.
+
+Introduce subtle environmental animation and atmosphere.
+
+Consider:
+
+- Moving grass.
+- Swaying plants.
+- Animated leaves.
+- Wind direction and intensity.
+- Floating pollen.
+- Fireflies.
+- Atmospheric particles.
+- Water movement where appropriate.
+- Environmental lighting changes.
+- Background depth.
+- Animated scenery.
+- Subtle environmental reactions to combat.
+
+Create different environmental identities for each stage.
+
+Every stage should have its own atmosphere, color palette, environmental animation, and visual personality.
+
+Introduce environmental events when they contribute to gameplay.
+
+For example, wind could affect certain projectiles, environmental spores could influence selected enemies, or terrain features could create meaningful tactical opportunities.
+
+However, environmental mechanics must be carefully balanced and clearly communicated.
+
+# 6. REDESIGN GAMEPLAY DEPTH AND STRATEGIC THINKING
+
+I do not want players to win simply by placing random defenders.
+
+The game must reward planning, tactical thinking, timing, resource management, and understanding enemy behavior.
+
+Examine all six defenders and redefine their strategic identities where necessary:
+
+- Dewbell.
+- Thornlance.
+- Embercup.
+- Barkshield.
+- Mosskeeper.
+- Bloomweaver.
+
+Every defender must have a meaningful reason to exist.
+
+For each one, define:
+
+- Primary role.
+- Secondary role.
+- Strengths.
+- Weaknesses.
+- Effective range.
+- Attack timing.
+- Damage behavior.
+- Targeting priorities.
+- Special abilities.
+- Interaction with other defenders.
+- Best situations for deployment.
+- Counters and vulnerabilities.
+
+Improve the interaction between defenders.
+
+Introduce meaningful combinations.
+
+Examples:
+
+- Defensive units protecting vulnerable attackers.
+- Support units improving the performance of nearby defenders.
+- Area attackers becoming more valuable against coordinated groups.
+- Anti-air defenders responding to flying threats.
+- Control units slowing enemies to increase the effectiveness of damage dealers.
+- Defensive structures interrupting enemy charges.
+- Strategic placement affecting protection and firing opportunities.
+
+These interactions must emerge from understandable game rules, not arbitrary bonuses.
+
+Players should gradually discover better strategies.
+
+Avoid making one defender universally superior.
+
+# 7. REBUILD ENEMY AI AND BEHAVIOR
+
+Enemy behavior must become more intelligent, varied, and believable.
+
+Do not let enemies simply follow predictable paths.
+
+Develop a clear AI architecture with state-based behavior and carefully designed decision-making.
+
+Consider:
+
+- Target prioritization.
+- Threat evaluation.
+- Lane selection.
+- Formation behavior.
+- Coordinated attacks.
+- Timing variation.
+- Tactical adaptation.
+- Special abilities.
+- Defensive responses.
+- Retreat or repositioning where appropriate.
+- Interaction with environmental hazards.
+
+Each enemy should have a distinct combat identity.
+
+For every enemy, document:
+
+1. Its purpose.
+2. Its movement behavior.
+3. Its target-selection logic.
+4. Its attack behavior.
+5. Its special ability.
+6. Its strengths.
+7. Its weaknesses.
+8. How the player can counter it.
+9. How it interacts with other enemies.
+
+Enemy AI must be challenging but fair.
+
+Never make enemies appear intelligent by secretly cheating, ignoring established rules, or using invisible advantages.
+
+# 8. CREATE MORE SOPHISTICATED ENEMY COORDINATION
+
+Enemies should sometimes cooperate.
+
+Develop coordinated encounters with clear tactical relationships.
+
+Examples:
+
+- Fast enemies scouting ahead.
+- Armored enemies protecting weaker units.
+- Support enemies disrupting defenders.
+- Flying units attacking vulnerable targets.
+- Heavy enemies creating openings for other enemies.
+- Different enemy types arriving in carefully timed formations.
+
+Coordination must be readable.
+
+Give players visual and audio indications when enemies are preparing combined attacks.
+
+Players should feel that they are facing an organized threat rather than unrelated enemies appearing at random.
+
+# 9. COMPLETELY IMPROVE BOSS ENCOUNTERS
+
+Boss battles must feel like major events.
+
+Do not simply increase enemy health and damage.
+
+Each boss should have:
+
+- Unique visual identity.
+- Large, impressive animations.
+- Distinct movement.
+- Multiple attack patterns.
+- Multiple phases.
+- Clear telegraphs.
+- Vulnerability windows.
+- Defensive mechanics.
+- Special abilities.
+- Environmental interaction.
+- Unique sound design.
+- Strong entrance and defeat sequences.
+
+The Rootmaw encounter must receive special attention.
+
+Make every boss phase mechanically different.
+
+The player should have to recognize patterns, react to warnings, make decisions, and exploit openings.
+
+The difficulty should escalate logically.
+
+A boss must feel powerful because of its mechanics, animation, and presentation, not just because it has enormous health.
+
+# 10. REBALANCE THE ENTIRE GAME ECONOMY
+
+Analyze the complete economy mathematically.
+
+Do not randomly change prices.
+
+Evaluate:
+
+- Starting resources.
+- Defender costs.
+- Dewbell production.
+- Production intervals.
+- Drop values.
+- Drop expiration.
+- Collection windows.
+- Combat rewards.
+- Refunds.
+- Upgrade costs.
+- Strategic opportunity costs.
+- Resource availability across all stages.
+
+Simulate multiple possible strategies.
+
+Test:
+
+- One-producer strategies.
+- Multiple-producer strategies.
+- Defensive openings.
+- Aggressive openings.
+- Mixed defensive compositions.
+- Different lane allocations.
+- Different collection intervals.
+- Different purchasing priorities.
+
+Use automated simulations to identify:
+
+- Dominant strategies.
+- Unviable strategies.
+- Unfair difficulty spikes.
+- Economic dead ends.
+- Exploitable mechanics.
+- Excessive waiting.
+- Overpowered combinations.
+
+Do not make one mandatory strategy the only viable path.
+
+The player should have several viable ways to win.
+
+Existing automated experiments have identified a successful Stage 3 baseline:
+
+- One Dewbell.
+- An initial deployment cost of approximately 330 from a 350-Dewlight starting budget.
+- A pickup routine around every 15 seconds.
+- Additional defenders purchased as resources become available.
+- A tested victory against the final Rootmaw with two core lives remaining, no defender losses, and one armored enemy leak.
+
+Treat this as a measured reference point, not proof that the economy is fully balanced.
+
+Improve the system so that alternative strategies can also succeed.
+
+# 11. REDESIGN STAGE AND WAVE PROGRESSION
+
+Every stage should tell a gameplay story.
+
+Create a logical progression of difficulty.
+
+Each new wave should introduce a meaningful challenge or combination.
+
+Avoid repetitive waves that merely increase enemy quantity.
+
+Design encounters around:
+
+- Enemy introductions.
+- Tactical lessons.
+- Increasing pressure.
+- Mixed enemy formations.
+- Resource-management decisions.
+- Defensive weaknesses.
+- Recovery opportunities.
+- Boss preparation.
+- Final encounters.
+
+The difficulty curve should feel deliberate.
+
+Give the player enough time to understand new mechanics before combining them.
+
+Every stage should have a distinctive identity and memorable encounters.
+
+# 12. INTRODUCE A MEANINGFUL DEFENDER PROGRESSION SYSTEM
+
+Explore a deeper progression system that does not destroy balance.
+
+Potential systems include:
+
+- Defender mastery.
+- Unlockable visual variations.
+- Cosmetic upgrades.
+- New animations.
+- Achievement-based rewards.
+- Tactical specializations.
+- Optional skill paths.
+- Challenges that reward experimentation.
+
+If you introduce actual combat upgrades, make sure they are carefully balanced.
+
+Avoid turning progression into a simple inflation of damage and health.
+
+Progression should unlock more strategic possibilities, not eliminate tactical decisions.
+
+Preserve the existing Rootglass Sigil and Garden Oath systems where possible, but evaluate whether their presentation and functionality can be improved.
+
+# 13. IMPROVE UI AND UX TO PROFESSIONAL STANDARDS
+
+Redesign the interface carefully.
+
+The player must immediately understand:
+
+- What is happening.
+- Which enemies are approaching.
+- Which defender is selected.
+- What each defender costs.
+- What each defender does.
+- How much resource is available.
+- Whether an ability is ready.
+- Whether a defender is damaged.
+- Why a defender cannot be placed.
+- When a wave is approaching.
+- What action is recommended or available.
+
+Improve:
+
+- Main menu.
+- Stage-selection screen.
+- Defender selection cards.
+- Resource display.
+- Wave information.
+- Enemy warnings.
+- Defender information panels.
+- Upgrade screens.
+- Boss health presentation.
+- Victory screen.
+- Defeat screen.
+- Pause menu.
+- Settings.
+- Challenge book.
+- Achievement displays.
+- Progression screens.
+
+Add smooth transitions.
+
+Use consistent typography, spacing, hierarchy, color, and iconography.
+
+Buttons must have clear hover, pressed, disabled, and active states.
+
+Every important interaction must provide immediate feedback.
+
+Do not hide important gameplay information behind decorative elements.
+
+# 14. BUILD A PROFESSIONAL TUTORIAL AND LEARNING EXPERIENCE
+
+The game should teach its mechanics naturally.
+
+Create a progressive tutorial.
+
+Introduce concepts in a logical order:
+
+- Selecting defenders.
+- Placing defenders.
+- Collecting resources.
+- Understanding enemy types.
+- Using special roles.
+- Protecting important lanes.
+- Interpreting warnings.
+- Managing the economy.
+- Preparing for bosses.
+
+Explain complex interactions through concise, contextual guidance.
+
+Avoid overwhelming the player with long instructions at the beginning.
+
+Introduce advanced concepts as the player encounters them.
+
+# 15. COMPLETE SOUND DESIGN AND AUDIO DIRECTION
+
+Sound is a major part of professional game feel.
+
+Review and redesign the audio experience.
+
+Create or improve:
+
+- Menu music.
+- Stage-specific music.
+- Combat ambience.
+- Defender placement sounds.
+- Attack sounds.
+- Projectile sounds.
+- Impact sounds.
+- Enemy movement sounds.
+- Enemy ability sounds.
+- Boss music.
+- Boss phase transitions.
+- Victory music.
+- Defeat audio.
+- Resource collection sounds.
+- Achievement sounds.
+- UI interaction sounds.
+
+Each important action should have a suitable audio response.
+
+Audio must be synchronized with animation and gameplay events.
+
+Use layered audio carefully.
+
+Avoid repetitive, harsh, excessively loud, or overlapping sound effects.
+
+Provide independent volume controls for music, sound effects, and general audio.
+
+Respect mute settings.
+
+Use properly licensed audio assets and document their licenses.
+
+# 16. MAKE MOBILE GAMEPLAY ACTUALLY COMFORTABLE
+
+Mobile support must be genuine, not just a desktop layout scaled down.
+
+Test:
+
+- Android phones.
+- iPhones.
+- Small-screen phones.
+- Large phones.
+- Tablets.
+- Portrait orientation.
+- Landscape orientation.
+
+Improve:
+
+- Touch precision.
+- Button size.
+- Hit regions.
+- Scrolling behavior.
+- Drag and placement controls.
+- Defender selection.
+- Resource collection.
+- Camera and board visibility.
+- Text readability.
+- Safe areas.
+- Orientation handling.
+
+Important touch targets should generally meet the 44 CSS-pixel minimum wherever the layout permits.
+
+Prevent accidental selections.
+
+Provide clear feedback for touch interactions.
+
+Do not allow important controls to become microscopic on portrait screens.
+
+If full gameplay is substantially better in landscape mode, implement a polished orientation experience rather than pretending that a tiny landscape game inside a portrait screen is good mobile support.
+
+# 17. PERFORMANCE AND ENGINEERING QUALITY
+
+Improve the underlying code architecture.
+
+Do not sacrifice software quality for visual features.
+
+Audit and improve:
+
+- Game loop.
+- Fixed timestep simulation.
+- Rendering pipeline.
+- Sprite and atlas management.
+- Animation scheduling.
+- Particle management.
+- Object lifecycle.
+- Memory usage.
+- Event handling.
+- Input handling.
+- Asset loading.
+- Audio management.
+- Save system.
+- Error handling.
+
+Avoid unnecessary DOM operations during gameplay.
+
+Avoid memory leaks.
+
+Avoid creating unlimited particles, projectiles, or temporary objects.
+
+Use pooling or other appropriate lifecycle-management techniques when useful.
+
+Keep rendering and simulation logic properly separated.
+
+Aim for smooth 60 FPS on capable desktop and mobile devices, with a graceful fallback on weaker hardware.
+
+Avoid unnecessary dependencies.
+
+Keep the game playable offline if that is part of the current delivery requirement.
+
+All essential assets must be bundled or handled through a reliable local asset strategy.
+
+# 18. SAVE SYSTEM, SETTINGS, AND RELIABILITY
+
+Review all saved data and persistence systems.
+
+Ensure that:
+
+- Stage progress is saved correctly.
+- Achievements persist.
+- Challenge progress persists.
+- Cosmetic unlocks persist.
+- Settings persist.
+- Invalid saved data cannot crash the game.
+- Older save formats can be migrated safely.
+- Duplicate rewards cannot be collected repeatedly.
+- Failed storage operations do not destroy in-memory progress.
+- Restarting the browser does not corrupt progression.
+
+Introduce a versioned save architecture if necessary.
+
+Provide safe defaults and recovery behavior.
+
+# 19. ACCESSIBILITY AND PLAYER COMFORT
+
+Consider players with different devices and visual needs.
+
+Implement appropriate options such as:
+
+- Reduced motion.
+- Adjustable sound.
+- Readable text sizes.
+- Strong visual contrast.
+- Clear iconography.
+- Distinct warning colors and shapes.
+- Options to reduce intense screen shake.
+- Avoidance of excessive flashing.
+- Clear distinction between enemy and friendly effects.
+
+Important information must not be conveyed through color alone.
+
+# 20. PROFESSIONAL GAME FEEL
+
+Pay attention to the small details that distinguish a professional game from an amateur one.
+
+Examples:
+
+- Buttons respond immediately.
+- Characters move with weight and personality.
+- Attacks have satisfying timing.
+- Hits produce convincing feedback.
+- Explosions have layered effects.
+- Boss entrances feel dramatic.
+- Resource collection feels rewarding.
+- Menus transition smoothly.
+- Enemies communicate their intentions.
+- Rewards feel meaningful.
+- Stage transitions feel coherent.
+- The battlefield remains readable during intense encounters.
+
+Use the principle of meaningful feedback:
+
+Every player action should create a clear response.
+
+Avoid unnecessary effects that add noise without improving gameplay.
+
+# 21. ADD NEW FEATURES ONLY WHEN THEY MAKE THE GAME BETTER
+
+Think beyond the existing implementation.
+
+Propose and implement genuinely valuable systems where appropriate.
+
+Consider:
+
+- Defender upgrades.
+- New enemy archetypes.
+- New boss mechanics.
+- New stage environments.
+- Environmental hazards.
+- Tactical terrain.
+- Optional challenge modifiers.
+- Endless survival mode.
+- Advanced difficulty mode.
+- Replay and statistics systems.
+- More meaningful achievements.
+- Best-run records.
+- Cosmetic customization.
+- New strategic interactions.
+
+Do not add features merely to increase the feature count.
+
+Each new feature must have a clear design purpose, proper implementation, user interface, testing, and balance analysis.
+
+Maintain a coherent game.
+
+# 22. STRICT QUALITY ASSURANCE
+
+A major transformation without rigorous testing is unacceptable.
+
+Create and run an extensive automated test suite.
+
+Test every major system independently and in complete gameplay sessions.
+
+## Functional tests
+
+Verify:
+
+- All defenders can be selected.
+- All defenders can be placed.
+- Invalid purchases are rejected.
+- Resource deductions are correct.
+- Resource collection works.
+- Defender attacks work.
+- Enemy damage works.
+- Enemy abilities work.
+- Special interactions work.
+- Boss phases work.
+- Victory conditions work.
+- Defeat conditions work.
+- Save and load work.
+- Achievements work.
+- Stage unlocking works.
+- Pause and resume work.
+- Settings work.
+
+## Gameplay tests
+
+Simulate multiple strategies across every stage.
+
+Measure:
+
+- Win rates.
+- Remaining core lives.
+- Defender losses.
+- Resource income.
+- Resource spending.
+- Enemy leaks.
+- Damage efficiency.
+- Time to complete.
+- Boss defeat time.
+- Difficulty progression.
+
+Do not rely only on one winning strategy.
+
+## Visual tests
+
+Capture screenshots and inspect:
+
+- Every menu.
+- Every stage.
+- Every defender.
+- Every enemy.
+- Major attacks.
+- Special abilities.
+- Boss phases.
+- Victory and defeat screens.
+- Mobile layouts.
+- Portrait and landscape layouts.
+
+Verify that no elements overlap, disappear, or render incorrectly.
+
+## Animation tests
+
+Inspect every animation at slow and normal speed.
+
+Check transitions between idle, attack, hit, special ability, and death.
+
+Identify jitter, snapping, incorrect timing, clipping, and unnatural movement.
+
+## Technical tests
+
+Require:
+
+- No uncaught browser errors.
+- No failed essential asset requests.
+- No critical console warnings.
+- No broken navigation.
+- No invalid game state.
+- No corrupted saves.
+- No uncontrolled object growth.
+- No critical performance spikes.
+
+Test complete sessions from the main menu through the final boss.
+
+# 23. PROJECT MANAGEMENT AND IMPLEMENTATION RULES
+
+Work systematically.
+
+Do not attempt to modify everything blindly in one enormous code replacement.
+
+Use a staged engineering process:
+
+**Phase A — Audit and architecture**
+
+Understand the complete current game and produce a detailed implementation plan.
+
+**Phase B — Core gameplay redesign**
+
+Improve gameplay logic, enemy behavior, defender roles, economy, waves, and boss encounters.
+
+**Phase C — Animation and visual overhaul**
+
+Upgrade character animation, environment, combat feedback, VFX, and effects.
+
+**Phase D — Audio overhaul**
+
+Improve music, sound effects, synchronization, and audio controls.
+
+**Phase E — UI/UX and mobile**
+
+Redesign menus, controls, tutorials, responsiveness, and accessibility.
+
+**Phase F — Progression and additional systems**
+
+Improve progression, achievements, challenges, customization, and other meaningful features.
+
+**Phase G — Full testing and optimization**
+
+Run comprehensive regression, balance, visual, and performance tests.
+
+**Phase H — Final release preparation**
+
+Produce a polished, stable, fully tested build.
+
+You may reorganize the code or introduce modular architecture if that significantly improves maintainability.
+
+However:
+
+- Preserve working systems unless there is a good reason to change them.
+- Do not silently remove existing features.
+- Do not overwrite important game mechanics without documenting the change.
+- Do not break previously working progression.
+- Do not sacrifice performance for unnecessary visual complexity.
+- Do not publish untested code as a finished release.
+- Use feature branches and reviewable commits.
+- Keep the original stable version recoverable.
+- Never overwrite the production version before final verification.
+
+# 24. REQUIRED DELIVERABLES
+
+I expect actual implementation, not just suggestions.
+
+Deliver:
+
+1. A substantially upgraded playable version of GREEN DEFENSE.
+2. The complete updated source code.
+3. A clean and maintainable project structure.
+4. A detailed game design document.
+5. A technical architecture document.
+6. A complete defender and enemy specification.
+7. A gameplay and economy balancing report.
+8. An explanation of all important AI systems.
+9. An animation and VFX specification.
+10. An audio asset and licensing report.
+11. A list of all added and improved features.
+12. A complete QA report.
+13. Screenshots of the new interface and gameplay.
+14. Performance and responsiveness results.
+15. A list of known limitations.
+16. A final standalone playable build, if offline standalone delivery remains supported.
+17. Clear instructions for running, testing, and maintaining the project.
+
+Every delivered system must be implemented and verified.
+
+Do not mark an incomplete feature as finished.
+
+# 25. FINAL ACCEPTANCE CRITERIA
+
+The work is not complete just because the game opens.
+
+I will consider the transformation successful only when:
+
+- The game has a noticeably stronger visual identity.
+- Character animations are substantially more professional.
+- Combat feels responsive, powerful, and satisfying.
+- Every defender has a meaningful strategic purpose.
+- Enemy behavior is intelligent, varied, and fair.
+- Boss battles are memorable and mechanically engaging.
+- The economy supports multiple viable strategies.
+- Stages have distinct identities and deliberate progression.
+- The interface is readable and polished.
+- Mobile controls are genuinely usable.
+- Audio and visual effects work together.
+- Existing progression systems remain reliable.
+- The game runs smoothly.
+- Critical and high-priority bugs are resolved.
+- The automated regression suite passes.
+- Complete gameplay sessions have been tested.
+- The final build is stable and ready for players.
+
+# 26. MOST IMPORTANT FINAL INSTRUCTION
+
+Do not think like someone who has been asked to edit an HTML game.
+
+Think like a senior game director who has been given responsibility for turning a promising prototype into a polished, commercially presentable indie game.
+
+Question existing design decisions.
+
+Identify weak systems.
+
+Improve the underlying logic.
+
+Introduce meaningful depth.
+
+Create beautiful animations.
+
+Make combat satisfying.
+
+Make enemies feel intelligent.
+
+Make the world feel alive.
+
+Make each stage memorable.
+
+Pay attention to details that most developers overlook.
+
+Do not rush toward adding features.
+
+Prioritize coherent design, excellent execution, and measurable quality.
+
+Do not settle for a result that is merely functional.
+
+**I want a complete and ambitious transformation of GREEN DEFENSE: better gameplay, deeper strategy, smarter AI, professional animation, outstanding visual effects, immersive audio, polished UI/UX, excellent mobile support, strong performance, and reliable engineering.**
+
+The final result must feel like a new generation of the original game while preserving the elements that make GREEN DEFENSE recognizable.
+
+Your job is to make the game genuinely exceptional.
