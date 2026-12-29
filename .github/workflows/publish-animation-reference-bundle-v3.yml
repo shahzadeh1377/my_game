@@ -1,0 +1,131 @@
+name: Build and publish GREEN DEFENSE Animation Reference Bundle v3
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - art/animation-production-v2
+    paths:
+      - "docs/ART_ANIMATION_PRODUCTION_V2/**"
+      - "tools/validate_art_v2_assets.py"
+      - "tests/test_validate_art_v2_assets.py"
+      - "artifacts/animation-reference-bundle-v3/SOURCE_LOCK.json"
+      - ".github/workflows/publish-animation-reference-bundle-v3.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: green-defense-animation-reference-bundle-v3
+  cancel-in-progress: false
+
+jobs:
+  verify-package-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout handoff branch
+        uses: actions/checkout@v4
+        with:
+          ref: art/animation-production-v2
+
+      - name: Run dependency-free validator unit tests
+        run: |
+          set -euo pipefail
+          python --version
+          python -m unittest discover -s tests -p 'test_*.py' -v
+
+      - name: Download pinned upstream source archives
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p dist/upstream
+          curl --fail --location --retry 3 --retry-delay 2 \
+            "https://github.com/shahzadeh1377/javad1377/releases/download/new/green-defense-art-source-pack.zip" \
+            --output dist/upstream/green-defense-art-source-pack.zip
+          curl --fail --location --retry 3 --retry-delay 2 \
+            "https://github.com/shahzadeh1377/javad1377/releases/download/green-defense-art-design-reference-v2/green-defense-art-design-reference-v2.zip" \
+            --output dist/upstream/green-defense-art-design-reference-v2.zip
+
+      - name: Verify upstream sizes, SHA-256 and ZIP integrity
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(stat -c %s dist/upstream/green-defense-art-source-pack.zip)" = "25896671"
+          test "$(stat -c %s dist/upstream/green-defense-art-design-reference-v2.zip)" = "35825"
+          echo "f5b80de56af246fc40f2d4e8bf5d9e6a00c010333eb50b3a2ca4dbaa8235b91d  dist/upstream/green-defense-art-source-pack.zip" | sha256sum --check
+          echo "1d6d6cf582fe3c506573988f2d24868ab2149dc5acf4922aa87cfcaa5a64fc07  dist/upstream/green-defense-art-design-reference-v2.zip" | sha256sum --check
+          unzip -t dist/upstream/green-defense-art-source-pack.zip
+          unzip -t dist/upstream/green-defense-art-design-reference-v2.zip
+
+      - name: Assemble distributable handoff bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          ROOT="green-defense-animation-production-reference-bundle-v3"
+          mkdir -p "dist/package/$ROOT/reference_archives"
+          mkdir -p "dist/package/$ROOT/docs"
+          mkdir -p "dist/package/$ROOT/tools"
+          mkdir -p "dist/package/$ROOT/tests"
+          cp dist/upstream/*.zip "dist/package/$ROOT/reference_archives/"
+          cp -a docs/ART_ANIMATION_PRODUCTION_V2 "dist/package/$ROOT/docs/"
+          cp tools/validate_art_v2_assets.py "dist/package/$ROOT/tools/"
+          cp tests/test_validate_art_v2_assets.py "dist/package/$ROOT/tests/"
+          cp artifacts/animation-reference-bundle-v3/SOURCE_LOCK.json "dist/package/$ROOT/"
+          cat > "dist/package/$ROOT/BUILD_VERIFICATION.md" <<'EOF'
+          # Build verification
+          This package was assembled by GitHub Actions from checksum-pinned public source releases.
+          Both source ZIPs passed exact size checks, SHA-256 checks and unzip -t.
+          The dependency-free validator unit tests passed before packaging.
+          This bundle contains original art/source reference archives and technical production documents.
+          It does NOT contain newly rendered runtime animation frames.
+          It is not a byte-for-byte reconstruction of the separately described 40.7 MB local v2 archive.
+          EOF
+          (
+            cd dist/package
+            zip -qr "../green-defense-animation-production-reference-bundle-v3.zip" "$ROOT"
+          )
+          unzip -t dist/green-defense-animation-production-reference-bundle-v3.zip
+          cp dist/upstream/green-defense-art-source-pack.zip dist/
+          cp dist/upstream/green-defense-art-design-reference-v2.zip dist/
+          (
+            cd dist
+            sha256sum \
+              green-defense-animation-production-reference-bundle-v3.zip \
+              green-defense-art-source-pack.zip \
+              green-defense-art-design-reference-v2.zip \
+              > SHA256SUMS.txt
+            cat SHA256SUMS.txt
+            stat -c '%n %s bytes' \
+              green-defense-animation-production-reference-bundle-v3.zip \
+              green-defense-art-source-pack.zip \
+              green-defense-art-design-reference-v2.zip
+          )
+
+      - name: Publish verified GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: green-defense-animation-production-reference-bundle-v3
+          name: GREEN DEFENSE Animation Production Reference Bundle v3
+          target_commitish: art/animation-production-v2
+          draft: false
+          prerelease: false
+          fail_on_unmatched_files: true
+          files: |
+            dist/green-defense-animation-production-reference-bundle-v3.zip
+            dist/green-defense-art-source-pack.zip
+            dist/green-defense-art-design-reference-v2.zip
+            dist/SHA256SUMS.txt
+          body: |
+            Verified animation-production handoff package for GREEN DEFENSE.
+
+            Includes:
+            - checksum-verified original art source pack
+            - checksum-verified v2 art design reference pack and 32-character register
+            - rig/anatomy/frame standards
+            - Shield Skeleton pilot specification
+            - animation/gameplay event contracts
+            - asset pipeline and QA acceptance matrix
+            - Google AI Studio handoff prompt
+            - dependency-free manifest/PNG validator and unit tests
+
+            Important: this package contains source/reference art and production specifications, not newly rendered runtime animation frames. It is a new v3 reassembly, not a byte-for-byte reconstruction of the unavailable local v2 archive.
