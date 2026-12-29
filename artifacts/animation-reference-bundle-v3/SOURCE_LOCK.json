@@ -1,0 +1,21 @@
+{
+  "bundle_name": "GREEN DEFENSE Animation Production Reference Bundle v3",
+  "release_tag": "green-defense-animation-production-reference-bundle-v3",
+  "generated_from": "Public immutable release assets in shahzadeh1377/javad1377",
+  "sources": [
+    {
+      "file": "green-defense-art-source-pack.zip",
+      "url": "https://github.com/shahzadeh1377/javad1377/releases/download/new/green-defense-art-source-pack.zip",
+      "size_bytes": 25896671,
+      "sha256": "f5b80de56af246fc40f2d4e8bf5d9e6a00c010333eb50b3a2ca4dbaa8235b91d"
+    },
+    {
+      "file": "green-defense-art-design-reference-v2.zip",
+      "url": "https://github.com/shahzadeh1377/javad1377/releases/download/green-defense-art-design-reference-v2/green-defense-art-design-reference-v2.zip",
+      "size_bytes": 35825,
+      "sha256": "1d6d6cf582fe3c506573988f2d24868ab2149dc5acf4922aa87cfcaa5a64fc07"
+    }
+  ],
+  "includes_runtime_animation_frames": false,
+  "note": "Reference/source archives only. Newly generated runtime frames must be produced, validated and visually reviewed separately."
+}
