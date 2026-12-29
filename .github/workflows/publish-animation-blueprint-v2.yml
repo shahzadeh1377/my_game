@@ -1,0 +1,53 @@
+name: Publish GREEN DEFENSE Animation Blueprint v2
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - art/animation-production-v2
+    paths:
+      - "artifacts/green-defense-advanced-animation-production-blueprint-v2.zip"
+
+permissions:
+  contents: write
+
+jobs:
+  verify-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout animation production branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+
+      - name: Verify blueprint archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          FILE="artifacts/green-defense-advanced-animation-production-blueprint-v2.zip"
+          test -f "$FILE"
+          echo "756a0c407429d6085345d05b1d0b78aea8334d492fb54e1fe8c8cef77b193837  $FILE" | sha256sum --check
+          unzip -t "$FILE"
+          mkdir -p dist
+          cp "$FILE" dist/
+          sha256sum dist/green-defense-advanced-animation-production-blueprint-v2.zip | tee dist/SHA256SUMS.txt
+          stat -c '%n %s bytes' dist/green-defense-advanced-animation-production-blueprint-v2.zip
+
+      - name: Publish verified GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: green-defense-animation-production-blueprint-v2
+          name: GREEN DEFENSE Advanced Animation Production Blueprint v2
+          target_commitish: art/animation-production-v2
+          draft: false
+          prerelease: false
+          files: |
+            dist/green-defense-advanced-animation-production-blueprint-v2.zip
+            dist/SHA256SUMS.txt
+          body: |
+            Verified 164-entry GREEN DEFENSE Advanced Animation Production Blueprint v2.
+            SHA-256 is checked before publication.
+            Contains 32 character dossiers, rig schematics, frame blocking,
+            animation engineering contracts, QA validators and the original art source reference.
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
