@@ -1,50 +1,32 @@
-# GREEN DEFENSE — Animation Blueprint v2 Binary Upload
+# Legacy v2 binary upload note — superseded
 
-The binary archive is supplied separately by the project owner.
+This file originally described a separately generated local archive named
+`green-defense-advanced-animation-production-blueprint-v2.zip`. That exact
+40,743,146-byte file is not present in the current workspace and is not in
+the public release history. It was **not** uploaded or reconstructed byte for
+byte. The former manual-upload instruction below is therefore retired.
 
-## Required archive
+## Current published package
 
-Filename:
-`green-defense-advanced-animation-production-blueprint-v2.zip`
+The actual, checksum-verified handoff is the v3 reassembled GitHub Release:
 
-Expected SHA-256:
-`756a0c407429d6085345d05b1d0b78aea8334d492fb54e1fe8c8cef77b193837`
+https://github.com/shahzadeh1377/my_game/releases/tag/green-defense-animation-production-reference-bundle-v3
 
-Verified locally by the handoff author:
-- 164 ZIP entries.
-- `unzip -t`: no errors.
-- Archive size: 40,743,146 bytes.
+Primary package:
+https://github.com/shahzadeh1377/my_game/releases/download/green-defense-animation-production-reference-bundle-v3/green-defense-animation-production-reference-bundle-v3.zip
 
-## Exact upload destination
+Separate source assets in the same release:
 
-Place the owner-supplied archive in this branch at:
+- `green-defense-art-source-pack.zip`
+- `green-defense-art-design-reference-v2.zip`
+- `SHA256SUMS.txt`
 
-`artifacts/green-defense-advanced-animation-production-blueprint-v2.zip`
+The package includes the pinned original art source pack, the v2 character/design reference pack, the production handoff documents, the Shield Skeleton pilot requirements, event/rigging/QA standards, and the validator with unit tests.
 
-Do not rename or recompress the supplied archive.
+## Important scope limitation
 
-## Automated Release publication
+The v3 package is a new reassembly from the actual public source archives and documents committed in this repository. It is **not** the old 40.7 MB local v2 ZIP.
 
-The default branch contains:
+The package contains source/reference material and production specifications. It does **not** contain newly rendered, runtime-ready character animation frames. Those must still be produced and verified by the art pipeline.
 
-`.github/workflows/publish-animation-blueprint-v2.yml`
-
-After the exact ZIP is committed to the path above on branch:
-
-`art/animation-production-v2`
-
-GitHub Actions will:
-1. Verify the exact SHA-256.
-2. Run `unzip -t`.
-3. Publish the archive and SHA256SUMS as the release:
-   `green-defense-animation-production-blueprint-v2`
-
-Expected download URL after a successful workflow:
-
-https://github.com/shahzadeh1377/my_game/releases/download/green-defense-animation-production-blueprint-v2/green-defense-advanced-animation-production-blueprint-v2.zip
-
-Do not claim the archive is published until the Release asset is present and can be downloaded again.
-
-## If the Google AI Studio workspace does not have the archive
-
-Ask the owner to upload the ZIP directly to the AI Studio project. Do not create an empty placeholder, Git LFS pointer without the actual LFS object, or a text file with the ZIP filename as a substitute.
+Do not ask the project owner to upload the unavailable legacy v2 ZIP. Use the published v3 Release above.
